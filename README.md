@@ -86,9 +86,7 @@ I track some of my IDE usage with [WakaTime](https://wakatime.com). Please bear 
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown   1 min                 ████████████████████████▓   99.14 %
-Jinja2     0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.46 %
-YAML       0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.40 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
