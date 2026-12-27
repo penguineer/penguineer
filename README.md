@@ -86,11 +86,11 @@ I track some of my IDE usage with [WakaTime](https://wakatime.com). Please bear 
 <!--START_SECTION:waka-->
 
 ```txt
-YAML                                     3 hrs 56 mins         ████████████████████▒░░░░   81.07 %
-JSON                                     38 mins               ███▒░░░░░░░░░░░░░░░░░░░░░   13.14 %
-Markdown                                 8 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.87 %
-Shell Script                             5 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.76 %
-Requirements.txt                         3 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.13 %
+YAML                                     3 hrs 53 mins         ████████████████████▒░░░░   80.88 %
+JSON                                     38 mins               ███▒░░░░░░░░░░░░░░░░░░░░░   13.27 %
+Markdown                                 8 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.90 %
+Shell Script                             5 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.78 %
+Requirements.txt                         3 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.15 %
 ```
 
 <!--END_SECTION:waka-->
